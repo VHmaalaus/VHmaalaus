@@ -1,1 +1,176 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VH Maalaus</title>
 
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', sans-serif;
+color: #1a1a1a;
+line-height: 1.6;
+}
+
+header {
+background: #0f2a44;
+color: white;
+padding: 20px 40px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+header h1 {
+font-size: 24px;
+}
+
+nav a {
+color: white;
+margin-left: 20px;
+text-decoration: none;
+font-weight: 500;
+}
+
+.hero {
+height: 90vh;
+background: linear-gradient(rgba(15,42,68,0.8), rgba(15,42,68,0.8)),
+url('https://images.unsplash.com/photo-1581578731548-c64695cc6952');
+background-size: cover;
+background-position: center;
+color: white;
+display: flex;
+align-items: center;
+padding: 40px;
+}
+
+.hero-content {
+max-width: 600px;
+}
+
+.hero h2 {
+font-size: 48px;
+margin-bottom: 20px;
+}
+
+.hero p {
+font-size: 18px;
+}
+
+.btn {
+display: inline-block;
+margin-top: 25px;
+padding: 15px 25px;
+background: #2d6cdf;
+color: white;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+}
+
+.section {
+padding: 80px 40px;
+text-align: center;
+}
+
+.services {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+margin-top: 40px;
+}
+
+.card {
+width: 280px;
+padding: 25px;
+border-radius: 12px;
+background: #f4f7fa;
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-5px);
+}
+
+.contact {
+background: #0f2a44;
+color: white;
+}
+
+footer {
+background: #0a1d2f;
+color: white;
+text-align: center;
+padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>VH Maalaus</h1>
+<nav>
+<a href="#palvelut">Palvelut</a>
+<a href="#yhteys">Yhteystiedot</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h2>Luotettavaa maalauspalvelua</h2>
+<p>
+Toteutamme maalaustyöt Pirkanmaalla – laadukkaasti, siististi ja ajallaan.
+</p>
+<a href="#yhteys" class="btn">Pyydä tarjous</a>
+</div>
+</section>
+
+<section class="section" id="palvelut">
+<h2>Palvelumme</h2>
+
+<div class="services">
+<div class="card">
+<h3>Omakotitalot</h3>
+<p>Ulkomaalaus ja sisämaalaukset kaikkiin koteihin.</p>
+</div>
+
+<div class="card">
+<h3>Hallit</h3>
+<p>Suuremmat kohteet ja teollisuusmaalaukset.</p>
+</div>
+
+<div class="card">
+<h3>Piharakenteet</h3>
+<p>Aidat, varastot ja muut pienrakennukset.</p>
+</div>
+</div>
+</section>
+
+<section class="section contact" id="yhteys">
+<h2>Ota yhteyttä</h2>
+<p>Ilmainen arviointi ilman sitoutumista</p>
+
+<p style="margin-top:20px;">
+📧 VHmaalaus@gmail.com<br>
+📞 045 840 7854<br>
+👤 Valtteri Heinonen
+</p>
+
+<a href="tel:0458407854" class="btn">Soita nyt</a>
+</section>
+
+<footer>
+© 2026 VH Maalaus
+</footer>
+
+</body>
+</html>
